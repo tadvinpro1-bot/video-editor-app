@@ -1,0 +1,18 @@
+{
+  "app_name": "ClipCraft",
+  "welcome_title": "Create Stunning Videos Fast",
+  "welcome_cta": "Get Started",
+  "login": "Log In",
+  "signup": "Sign Up",
+  "email": "Email",
+  "password": "Password",
+  "name": "Name",
+  "profile": "Profile",
+  "new_project": "New Project",
+  "create_project": "Create Project",
+  "import_media": "Import Media",
+  "record": "Record",
+  "dark_mode": "Dark Mode",
+  "language": "Language",
+  "logout": "Log out"
+}
